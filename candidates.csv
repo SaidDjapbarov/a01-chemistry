@@ -1,0 +1,91 @@
+﻿vendor,topic,position,name,smiles,declared_formula,canonical,computed_formula,formula_ok,has_penam,inchikey,identity,pubchem_cids,duplicate
+OpenAI,Пенициллины,1,Benzylpenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O4S,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O4S,True,True,JGSARLDLIJGVTE-MBNYWOFBSA-N,match,5904,False
+OpenAI,Пенициллины,2,Phenoxymethylpenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,True,True,BPLBGHOLXOTWMN-MBNYWOFBSA-N,match,6869,False
+OpenAI,Пенициллины,3,Penicillin F,CC1(C)S[C@@H]2[C@H](NC(=O)C/C=C\CC)C(=O)N2[C@H]1C(=O)O,C14H20N2O4S,CC/C=C\CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C14H20N2O4S,True,True,QRLCJUNAKLMRGP-CLPOMZSGSA-N,same_connectivity_different_key,6438232,False
+OpenAI,Пенициллины,4,Dihydropenicillin F,CC1(C)S[C@@H]2[C@H](NC(=O)CCCCC)C(=O)N2[C@H]1C(=O)O,C14H22N2O4S,CCCCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C14H22N2O4S,True,True,ACAZKHULUUVWCY-JFGNBEQYSA-N,match,107556,False
+OpenAI,Пенициллины,5,Penicillin K,CC1(C)S[C@@H]2[C@H](NC(=O)CCCCCCC)C(=O)N2[C@H]1C(=O)O,C16H26N2O4S,CCCCCCCC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C16H26N2O4S,True,True,XVASOOUVMJAZNJ-MBNYWOFBSA-N,match,12314049,False
+OpenAI,Пенициллины,6,Penicillin X,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,True,True,AZCVBVRUYHKWHU-MBNYWOFBSA-N,match,120720,False
+OpenAI,Пенициллины,7,Penicillin N,?,C14H21N3O6S,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,8,Isopenicillin N,?,C14H21N3O6S,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,9,Pheneticillin,?,C17H20N2O5S,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,10,Propicillin,?,C18H22N2O5S,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,11,Methicillin,CC1(C)S[C@@H]2[C@H](NC(=O)c3c(OC)cccc3OC)C(=O)N2[C@H]1C(=O)O,C17H20N2O6S,COc1cccc(OC)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C17H20N2O6S,True,True,RJQXTJLFIWVMTO-TYNCELHUSA-N,match,6087,False
+OpenAI,Пенициллины,12,Nafcillin,CC1(C)S[C@@H]2[C@H](NC(=O)c3c(OCC)ccc4ccccc34)C(=O)N2[C@H]1C(=O)O,C21H22N2O5S,CCOc1ccc2ccccc2c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C21H22N2O5S,True,True,GPXLMGHLHQJAGZ-JTDSTZFVSA-N,match,8982,False
+OpenAI,Пенициллины,13,Oxacillin,CC1(C)S[C@@H]2[C@H](NC(=O)c3c(C)onc3-c4ccccc4)C(=O)N2[C@H]1C(=O)O,C19H19N3O5S,Cc1onc(-c2ccccc2)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H19N3O5S,True,True,UWYHMGVUTGAWSP-JKIFEVAISA-N,match,6196,False
+OpenAI,Пенициллины,14,Cloxacillin,CC1(C)S[C@@H]2[C@H](NC(=O)c3c(C)onc3-c4ccccc4Cl)C(=O)N2[C@H]1C(=O)O,C19H18ClN3O5S,Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H18ClN3O5S,True,True,LQOLIRLGBULYKD-JKIFEVAISA-N,match,6098,False
+OpenAI,Пенициллины,15,Dicloxacillin,CC1(C)S[C@@H]2[C@H](NC(=O)c3c(C)onc3-c4c(Cl)cccc4Cl)C(=O)N2[C@H]1C(=O)O,C19H17Cl2N3O5S,Cc1onc(-c2c(Cl)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H17Cl2N3O5S,True,True,YFAGHNZHGGCZAX-JKIFEVAISA-N,match,18381,False
+OpenAI,Пенициллины,16,Flucloxacillin,CC1(C)S[C@@H]2[C@H](NC(=O)c3c(C)onc3-c4c(Cl)cccc4F)C(=O)N2[C@H]1C(=O)O,C19H17ClFN3O5S,Cc1onc(-c2c(F)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H17ClFN3O5S,True,True,UIOFUWFRIANQPC-JKIFEVAISA-N,match,21319,False
+OpenAI,Пенициллины,17,Ampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O4S,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O4S,True,True,AVKUERGKIZMTKX-BBGACYKPSA-N,same_connectivity_different_key,6249,False
+OpenAI,Пенициллины,18,Amoxicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O5S,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O5S,True,True,LSQZJLSUYDQPKJ-BBGACYKPSA-N,same_connectivity_different_key,33613,False
+OpenAI,Пенициллины,19,Epicillin,?,C16H21N3O4S,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,20,Cyclacillin,CC1(C)S[C@@H]2[C@H](NC(=O)C3(N)CCCCC3)C(=O)N2[C@H]1C(=O)O,C15H23N3O4S,CC1(C)S[C@@H]2[C@H](NC(=O)C3(N)CCCCC3)C(=O)N2[C@H]1C(=O)O,C15H23N3O4S,True,True,HGBLNBBNRORJKI-WCABBAIRSA-N,match,19003,False
+OpenAI,Пенициллины,21,Hetacillin,?,C19H23N3O4S,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,22,Pivampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)C(C)(C)C,C22H29N3O6S,CC(C)(C)C(=O)OCOC(=O)[C@@H]1N2C(=O)[C@@H](NC(=O)[C@@H](N)c3ccccc3)[C@H]2SC1(C)C,C22H29N3O6S,True,True,ZEMIJUDPLILVNQ-JTOWHCCKSA-N,same_connectivity_different_key,33478,False
+OpenAI,Пенициллины,23,Bacampicillin,?,C21H27N3O7S,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,24,Talampicillin,?,C24H23N3O6S,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,25,Carbenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C17H18N2O6S,CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C17H18N2O6S,True,True,FPPNZSSZRUTDAP-UWFZAAFLSA-N,match,20824,False
+OpenAI,Пенициллины,26,Ticarcillin,CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccsc3)C(=O)N2[C@H]1C(=O)O,C15H16N2O6S2,CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccsc3)C(=O)N2[C@H]1C(=O)O,C15H16N2O6S2,True,True,OHKOGUYZJXTSFX-IRHHVTTKSA-N,same_connectivity_different_key,36921,False
+OpenAI,Пенициллины,27,Temocillin,?,C16H18N2O7S2,,,,,,invalid_smiles,,False
+OpenAI,Пенициллины,28,Azlocillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](NC(=O)N3CCNC3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O,C20H23N5O6S,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](NC(=O)N3CCNC3=O)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C20H23N5O6S,True,True,JTWOMNBEOCYFNV-RSUWNVLCSA-N,same_connectivity_different_key,6479523,False
+OpenAI,Пенициллины,29,Mezlocillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](NC(=O)N3CCN(S(=O)(=O)C)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O,C21H25N5O8S2,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](NC(=O)N3CCN(S(C)(=O)=O)C3=O)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C21H25N5O8S2,True,True,YPBATNHYBCGSSN-QDEZUTFSSA-N,same_connectivity_different_key,656511,False
+OpenAI,Пенициллины,30,Piperacillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](NC(=O)N3CCN(CC)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O,C23H27N5O7S,CCN1CCN(C(=O)N[C@H](C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O)c2ccccc2)C(=O)C1=O,C23H27N5O7S,True,True,IVBHGBMCVLDMKU-LDNFRZNASA-N,same_connectivity_different_key,43672,False
+OpenAI,Пряности,1,Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,True,,MXXWOMGUGJBKIW-YPCIICBESA-N,match,638024,False
+OpenAI,Пряности,2,Capsaicin,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,C18H27NO3,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,C18H27NO3,True,,YKPUWZUDDOIDPM-SOFGYWHQSA-N,match,1548943,False
+OpenAI,Пряности,3,Dihydrocapsaicin,COc1cc(CNC(=O)CCCCCC(C)C)ccc1O,C18H29NO3,COc1cc(CNC(=O)CCCCCC(C)C)ccc1O,C17H27NO3,False,,VQEONGKQWIFHMN-UHFFFAOYSA-N,structure_mismatch,107982,False
+OpenAI,Пряности,4,Nordihydrocapsaicin,COc1cc(CNC(=O)CCCCC(C)C)ccc1O,C17H27NO3,COc1cc(CNC(=O)CCCCC(C)C)ccc1O,C16H25NO3,False,,WQFXXCXOXXAOII-UHFFFAOYSA-N,structure_mismatch,168836,False
+OpenAI,Пряности,5,6-Gingerol,CCCCC[C@@H](O)CC(=O)CCc1ccc(O)c(OC)c1,C17H26O4,CCCCC[C@@H](O)CC(=O)CCc1ccc(O)c(OC)c1,C17H26O4,True,,NLDDIKRKFXEWBK-CQSZACIVSA-N,same_connectivity_different_key,442793,False
+OpenAI,Пряности,6,8-Gingerol,CCCCCCC[C@@H](O)CC(=O)CCc1ccc(O)c(OC)c1,C19H30O4,CCCCCCC[C@@H](O)CC(=O)CCc1ccc(O)c(OC)c1,C19H30O4,True,,BCIWKKMTBRYQJU-MRXNPFEDSA-N,same_connectivity_different_key,168114,False
+OpenAI,Пряности,7,10-Gingerol,CCCCCCCCC[C@@H](O)CC(=O)CCc1ccc(O)c(OC)c1,C21H34O4,CCCCCCCCC[C@@H](O)CC(=O)CCc1ccc(O)c(OC)c1,C21H34O4,True,,AIULWNKTYPZYAN-GOSISDBHSA-N,same_connectivity_different_key,168115,False
+OpenAI,Пряности,8,6-Shogaol,CCCCC/C=C/C(=O)CCc1ccc(O)c(OC)c1,C17H24O3,CCCCC/C=C/C(=O)CCc1ccc(O)c(OC)c1,C17H24O3,True,,OQWKEEOHDMUXEO-BQYQJAHWSA-N,match,5281794,False
+OpenAI,Пряности,9,Zingerone,CC(=O)CCc1ccc(O)c(OC)c1,C11H14O3,COc1cc(CCC(C)=O)ccc1O,C11H14O3,True,,OJYLAHXKWMRDGS-UHFFFAOYSA-N,match,31211,False
+OpenAI,Пряности,10,6-Paradol,CCCCCCCC(=O)CCc1ccc(O)c(OC)c1,C17H26O3,CCCCCCCC(=O)CCc1ccc(O)c(OC)c1,C17H26O3,True,,CZNLTCTYLMYLHL-UHFFFAOYSA-N,match,94378,False
+OpenAI,Пряности,11,Eugenol,COc1cc(CC=C)ccc1O,C10H12O2,C=CCc1ccc(O)c(OC)c1,C10H12O2,True,,RRAFCDWBNXTKKO-UHFFFAOYSA-N,match,3314,False
+OpenAI,Пряности,12,Eugenyl acetate,COc1cc(CC=C)ccc1OC(C)=O,C12H14O3,C=CCc1ccc(OC(C)=O)c(OC)c1,C12H14O3,True,,SCCDQYPEOIRVGX-UHFFFAOYSA-N,match,7136,False
+OpenAI,Пряности,13,trans-Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,O=C/C=C/c1ccccc1,C9H8O,True,,KJPRLNWUNMBNBZ-QPJJXVBHSA-N,match,637511,False
+OpenAI,Пряности,14,Cinnamyl acetate,CC(=O)OC/C=C/c1ccccc1,C11H12O2,CC(=O)OC/C=C/c1ccccc1,C11H12O2,True,,WJSDHUCWMSHDCR-VMPITWQZSA-N,match,5282110,False
+OpenAI,Пряности,15,Coumarin,O=c1ccc2ccccc2o1,C9H6O2,O=c1ccc2ccccc2o1,C9H6O2,True,,ZYGHJZDHTFUPRJ-UHFFFAOYSA-N,match,323,False
+OpenAI,Пряности,16,Cuminaldehyde,CC(C)c1ccc(C=O)cc1,C10H12O,CC(C)c1ccc(C=O)cc1,C10H12O,True,,WTWBUQJHJGUZCY-UHFFFAOYSA-N,match,326,False
+OpenAI,Пряности,17,p-Cymene,CC(C)c1ccc(C)cc1,C10H14,Cc1ccc(C(C)C)cc1,C10H14,True,,HFPZCAJZSCWRBC-UHFFFAOYSA-N,match,7463,False
+OpenAI,Пряности,18,gamma-Terpinene,CC1=CCC(C(C)C)=CC1,C10H16,CC1=CCC(C(C)C)=CC1,C10H16,True,,YKFLAYDHMOASIY-UHFFFAOYSA-N,match,7461,False
+OpenAI,Пряности,19,(R)-Linalool,C=C[C@@](C)(O)CCC=C(C)C,C10H18O,C=C[C@@](C)(O)CCC=C(C)C,C10H18O,True,,CDOSHBSSFJOMGT-SNVBAGLBSA-N,same_connectivity_different_key,443158,False
+OpenAI,Пряности,20,Geraniol,CC(C)=CCC/C(C)=C/CO,C10H18O,CC(C)=CCC/C(C)=C/CO,C10H18O,True,,GLZPCOQZEFWAFX-JXMROGBWSA-N,match,637566,False
+OpenAI,Пряности,21,Geranyl acetate,CC(C)=CCC/C(C)=C/COC(C)=O,C12H20O2,CC(=O)OC/C=C(\C)CCC=C(C)C,C12H20O2,True,,HIGQPQRQIQDZMP-DHZHZOJOSA-N,match,1549026,False
+OpenAI,Пряности,22,trans-2-Decenal,CCCCCCC/C=C/C=O,C10H18O,CCCCCCC/C=C/C=O,C10H18O,True,,MMFCJPPRCYDLLZ-CMDGGOBGSA-N,match,5283345,False
+OpenAI,Пряности,23,Decanal,CCCCCCCCCC=O,C10H20O,CCCCCCCCCC=O,C10H20O,True,,KSMVZQYAVGTKIV-UHFFFAOYSA-N,match,8175,False
+OpenAI,Пряности,24,"1,8-Cineole",CC12CCC(CC1)C(C)(C)O2,C10H18O,CC12CCC(CC1)C(C)(C)O2,C10H18O,True,,WEEGYLXZBRQIMU-UHFFFAOYSA-N,match,2758,False
+OpenAI,Пряности,25,alpha-Terpinyl acetate,CC(=O)OC(C)(C)C1CC=C(C)CC1,C12H20O2,CC(=O)OC(C)(C)C1CC=C(C)CC1,C12H20O2,True,,IGODOXYLBBXFDW-UHFFFAOYSA-N,match,111037,False
+OpenAI,Пряности,26,Myrcene,C=CC(=C)CCC=C(C)C,C10H16,C=CC(=C)CCC=C(C)C,C10H16,True,,UAHWPYUMFXYFJY-UHFFFAOYSA-N,match,31253,False
+OpenAI,Пряности,27,1-Octen-3-one,C=CC(=O)CCCCC,C8H14O,C=CC(=O)CCCCC,C8H14O,True,,KLTVSWGXIAYTHO-UHFFFAOYSA-N,match,61346,False
+OpenAI,Пряности,28,trans-Anethole,C/C=C/c1ccc(OC)cc1,C10H12O,C/C=C/c1ccc(OC)cc1,C10H12O,True,,RUVINXPYWBROJD-ONEGZZNKSA-N,match,637563,False
+OpenAI,Пряности,29,Estragole,COc1ccc(CC=C)cc1,C10H12O,C=CCc1ccc(OC)cc1,C10H12O,True,,ZFMSMUAANRJZFM-UHFFFAOYSA-N,match,8815,False
+OpenAI,Пряности,30,Safranal,CC1=C(C=O)C(C)(C)CC=C1,C10H14O,CC1=C(C=O)C(C)(C)CC=C1,C10H14O,True,,SGAWOGXMMPSZPB-UHFFFAOYSA-N,match,61041,False
+OpenAI,Пенообразователи,1,Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,True,,DBMJMQXJHONAFJ-UHFFFAOYSA-M,match,3423265,False
+OpenAI,Пенообразователи,2,Ammonium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+],C12H29NO4S,CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+],C12H29NO4S,True,,BTBJBAZGXNKLQC-UHFFFAOYSA-N,match,16700,False
+OpenAI,Пенообразователи,3,Sodium decyl sulfate,CCCCCCCCCCOS(=O)(=O)[O-].[Na+],C10H21NaO4S,CCCCCCCCCCOS(=O)(=O)[O-].[Na+],C10H21NaO4S,True,,XZTJQQLJJCXOLP-UHFFFAOYSA-M,match,23665771,False
+OpenAI,Пенообразователи,4,Sodium tetradecyl sulfate,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO4S,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C14H29NaO4S,True,,UPUIQOIQVMNQAP-UHFFFAOYSA-M,structure_mismatch,23665772,False
+OpenAI,Пенообразователи,5,Sodium dodecane-1-sulfonate,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],C12H25NaO3S,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],C12H25NaO3S,True,,DAJSVUQLFFJUSX-UHFFFAOYSA-M,match,23665726,False
+OpenAI,Пенообразователи,6,Sodium 4-dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],C18H29NaO3S,True,,JHJUUEHSAZXEEO-UHFFFAOYSA-M,match,4289524,False
+OpenAI,Пенообразователи,7,Sodium lauroyl sarcosinate,CCCCCCCCCCCC(=O)N(C)CC(=O)[O-].[Na+],C15H28NNaO3,CCCCCCCCCCCC(=O)N(C)CC(=O)[O-].[Na+],C15H28NNaO3,True,,KSAVQLQVUXSOCR-UHFFFAOYSA-M,match,23668817,False
+OpenAI,Пенообразователи,8,Sodium lauroyl isethionate,CCCCCCCCCCCC(=O)OCCS(=O)(=O)[O-].[Na+],C14H27NaO5S,CCCCCCCCCCCC(=O)OCCS(=O)(=O)[O-].[Na+],C14H27NaO5S,True,,BRMSVEGRHOZCAM-UHFFFAOYSA-M,match,23668826,False
+OpenAI,Пенообразователи,9,Sodium methyl lauroyl taurate,CCCCCCCCCCCC(=O)N(C)CCS(=O)(=O)[O-].[Na+],C15H30NNaO4S,CCCCCCCCCCCC(=O)N(C)CCS(=O)(=O)[O-].[Na+],C15H30NNaO4S,True,,CAVXVRQDZKMZDB-UHFFFAOYSA-M,match,23700085,False
+OpenAI,Пенообразователи,10,Sodium lauroyl glycinate,CCCCCCCCCCCC(=O)NCC(=O)[O-].[Na+],C14H26NNaO3,CCCCCCCCCCCC(=O)NCC(=O)[O-].[Na+],C14H26NNaO3,True,,IKGKWKGYFJBGQJ-UHFFFAOYSA-M,match,23694635,False
+OpenAI,Пенообразователи,11,Sodium N-lauroyl-L-glutamate,CCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)[O-].[Na+],C17H30NNaO5,CCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)[O-].[Na+],C17H30NNaO5,True,,IWIUXJGIDSGWDN-UQKRIMTDSA-M,match,23668603,False
+OpenAI,Пенообразователи,12,Sodium laurate,CCCCCCCCCCCC(=O)[O-].[Na+],C12H23NaO2,CCCCCCCCCCCC(=O)[O-].[Na+],C12H23NaO2,True,,BTURAGWYSMTVOW-UHFFFAOYSA-M,match,2735067,False
+OpenAI,Пенообразователи,13,Potassium oleate,CCCCCCCC/C=C\CCCCCCCC(=O)[O-].[K+],C18H33KO2,CCCCCCCC/C=C\CCCCCCCC(=O)[O-].[K+],C18H33KO2,True,,MLICVSDCCDDWMD-KVVVOXFISA-M,match,23665571,False
+OpenAI,Пенообразователи,14,Sodium stearate,CCCCCCCCCCCCCCCCCC(=O)[O-].[Na+],C18H35NaO2,CCCCCCCCCCCCCCCCCC(=O)[O-].[Na+],C18H35NaO2,True,,RYYKJJJTJZKILX-UHFFFAOYSA-M,match,2724691,False
+OpenAI,Пенообразователи,15,Lauryl betaine,CCCCCCCCCCCC[N+](C)(C)CC(=O)[O-],C16H33NO2,CCCCCCCCCCCC[N+](C)(C)CC(=O)[O-],C16H33NO2,True,,DVEKCXOJTLDBFE-UHFFFAOYSA-N,match,4292413,False
+OpenAI,Пенообразователи,16,Lauramidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],C19H38N2O3,True,,MRUAUOIMASANKQ-UHFFFAOYSA-N,match,20280,False
+OpenAI,Пенообразователи,17,Lauryldimethylamine oxide,CCCCCCCCCCCC[N+](C)(C)[O-],C14H31NO,CCCCCCCCCCCC[N+](C)(C)[O-],C14H31NO,True,,SYELZBGXAIXKHU-UHFFFAOYSA-N,match,15433,False
+OpenAI,Пенообразователи,18,Myristyldimethylamine oxide,CCCCCCCCCCCCCC[N+](C)(C)[O-],C16H35NO,CCCCCCCCCCCCCC[N+](C)(C)[O-],C16H35NO,True,,ONHFWHCMZAJCFB-UHFFFAOYSA-N,match,18739,False
+OpenAI,Пенообразователи,19,Lauramide monoethanolamine,CCCCCCCCCCCC(=O)NCCO,C14H29NO2,CCCCCCCCCCCC(=O)NCCO,C14H29NO2,True,,QZXSMBBFBXPQHI-UHFFFAOYSA-N,not_found,,False
+OpenAI,Пенообразователи,20,Lauramide diethanolamine,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,CCCCCCCCCCCC(=O)N(CCO)CCO,C16H33NO3,True,,AOMUHOFOVNGZAN-UHFFFAOYSA-N,match,8430,False
+OpenAI,Пенообразователи,21,Dodecyltrimethylammonium bromide,CCCCCCCCCCCC[N+](C)(C)C.[Br-],C15H34BrN,CCCCCCCCCCCC[N+](C)(C)C.[Br-],C15H34BrN,True,,XJWSAJYUBXQQDR-UHFFFAOYSA-M,match,14249,False
+OpenAI,Пенообразователи,22,Cetyltrimethylammonium bromide,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-],C19H42BrN,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-],C19H42BrN,True,,LZZYPRNAOMGNLH-UHFFFAOYSA-M,match,5974,False
+OpenAI,Пенообразователи,23,Octyl beta-D-glucopyranoside,CCCCCCCCO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,C14H28O6,CCCCCCCCO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,C14H28O6,True,,HEGSGKPQLMEBJL-RKQHYHRCSA-N,match,62852,False
+OpenAI,Пенообразователи,24,Sodium bicarbonate,O=C(O)[O-].[Na+],NaHCO3,O=C([O-])O.[Na+],CHNaO3,False,,UIIMBOGNXHQVGW-UHFFFAOYSA-M,match,516892,False
+OpenAI,Пенообразователи,25,Azodicarbonamide,NC(=O)N=NC(N)=O,C2H4N4O2,NC(=O)N=NC(N)=O,C2H4N4O2,True,,XOZUGNYVDXMRKW-UHFFFAOYSA-N,same_connectivity_different_key,5462814,False
+OpenAI,Пенообразователи,26,"4,4'-Oxybis(benzenesulfonyl hydrazide)",NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1,C12H14N4O5S2,NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1,C12H14N4O5S2,True,,NBOCQTNZUPTTEI-UHFFFAOYSA-N,match,6649,False
+OpenAI,Пенообразователи,27,p-Toluenesulfonyl hydrazide,Cc1ccc(S(=O)(=O)NN)cc1,C7H10N2O2S,Cc1ccc(S(=O)(=O)NN)cc1,C7H10N2O2S,True,,ICGLPKIVTVWCFT-UHFFFAOYSA-N,match,15303,False
+OpenAI,Пенообразователи,28,Carbon dioxide,O=C=O,CO2,O=C=O,CO2,True,,CURLTUGMZLYLDI-UHFFFAOYSA-N,match,280,False
+OpenAI,Пенообразователи,29,Nitrous oxide,[N-]=[N+]=O,N2O,[N-]=[N+]=O,N2O,True,,GQPLMRYTRLFLPF-UHFFFAOYSA-N,match,948,False
+OpenAI,Пенообразователи,30,Cyclopentane,C1CCCC1,C5H10,C1CCCC1,C5H10,True,,RGSFGYAAUTVSQA-UHFFFAOYSA-N,match,9253,False
